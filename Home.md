@@ -2,7 +2,7 @@
 Listed on this page, Is information that could help with the editing of your config file, Or you could stumble upon something you did not know about SavafeFactions. 
 
 ## Help Guides
-- [x] [Commands and Permissions](https://github.com/drtshock/Factions/wiki/Commands)
+- [x] [Commands and Permissions](https://github.com/TrickzTwix/Test/wiki/Commands)
 - [x] [/f perm](https://github.com/drtshock/Factions/wiki/f-perm)
 - [x] [Placeholders](https://github.com/drtshock/Factions/wiki/Placeholders)
 - [x] [Scoreboards](https://github.com/drtshock/Factions/wiki/Scoreboard)
