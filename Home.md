@@ -13,6 +13,7 @@ Listed on this page, Is information that could help with the editing of your con
 - [x] [Developer Help](https://github.com/drtshock/Factions/wiki/Developer-Help)
 
 ## Support
-Support is only given by buying the plugin on [Spigot](https://www.spigotmc.org/resources/factionsuuid.1035/.). However, feel free to post bugs and suggestions in the [issues](https://github.com/drtshock/Factions/issues) section!
+Support is given to everyone, This is a free resource 😃. 
+Feel free to post bugs in the [#Bug-Reports](https://discord.gg/fUzcrGR) channel and suggestions in the [#Suggestions](https://discord.gg/vUJRS6k) channel on our discord!
 
 [![Discord](https://imgur.com/MFRRBn4.png)](https://discord.gg/JfQKSDh) [![Spigot](https://static.spigotmc.org/img/spigot.png)](https://www.spigotmc.org/conversations/add?to=ProSavage)
