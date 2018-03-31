@@ -1,16 +1,21 @@
 # Welcome to the SavageFactions Wiki!
-Listed on this page, Is information that could help with the editing of your config file, Or you could stumble upon something you did not know about SavafeFactions. 
+Listed on this page, Is information that could help with the editing of your config file, Or you could stumble upon something you did not know about SavageFactions. 
 
-## Help Guides
-- [x] [Commands and Permissions](https://github.com/TrickzTwix/Test/wiki/Commands)
-- [x] [/f perm]
-- [x] [Placeholders]
-- [x] [Scoreboards]
-- [x] [Lang.yml file]
-- [x] [Definitions]
-- [x] [Faction Warps]
-- [x] [FAQ]
-- [x] [Developer Help]
+
+***
+| Table of contents | ☑
+--- |--- |
+| [Commands and Permissions](https://github.com/TrickzTwix/Test/wiki/Commands) | ☑ |
+| [/f perm](https://github.com/TrickzTwix/Test/wiki/-f-perm) | ☑
+| [Placeholders](https://github.com/TrickzTwix/Test/wiki/PlaceHolders) | ☑
+| [Scoreboards](https://github.com/TrickzTwix/Test/wiki/Scoreboard) | ☑
+| [Lang.yml file](https://github.com/TrickzTwix/Test/wiki/Lang.yml-File) | ☑
+| [Faction Warps](https://github.com/TrickzTwix/Test/wiki/Faction-Warps) | ☑
+| [FAQ](https://github.com/TrickzTwix/Test/wiki/FAQ) | ☒
+| [Developer Help](https://github.com/TrickzTwix/Test/wiki/Developer-Help) | ☑
+
+
+***
 
 ## Support
 Support is given to everyone, This is a free resource 😃. 
